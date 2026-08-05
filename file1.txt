@@ -1,1 +1,2 @@
 git lab exersie tutorial 1
+this is a closed book tutorial
